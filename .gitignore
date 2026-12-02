@@ -1,0 +1,12 @@
+node_modules/
+desktop/dist/
+desktop/ui/
+.wrangler/
+*.exe
+
+# secrets and personal config: never commit
+tools/secrets.json
+tools/worker-secrets.json
+server/wrangler.jsonc
+SETUP.md
+.env

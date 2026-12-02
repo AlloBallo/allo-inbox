@@ -1,0 +1,24 @@
+// Copy this file to wrangler.jsonc and fill in the IDs (see README).
+{
+  "name": "allo-inbox",
+  "main": "src/index.js",
+  "compatibility_date": "2025-09-01",
+  "workers_dev": true,
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS",
+    "run_worker_first": ["/api/*"]
+  },
+  "d1_databases": [
+    { "binding": "DB", "database_name": "allo-inbox", "database_id": "PASTE-YOUR-D1-DATABASE-ID" }
+  ],
+  "kv_namespaces": [
+    { "binding": "FILES", "id": "PASTE-YOUR-KV-NAMESPACE-ID" }
+  ],
+  "triggers": { "crons": ["* * * * *"] },
+  "vars": {
+    "VAPID_PUBLIC": "PASTE-THE-VAPID_PUBLIC-FROM-gen-secrets",
+    "VAPID_SUBJECT": "https://example.com"
+  },
+  "observability": { "enabled": true }
+}

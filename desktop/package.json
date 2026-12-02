@@ -1,0 +1,43 @@
+{
+  "name": "allo-inbox",
+  "productName": "allo-inbox",
+  "version": "1.3.0",
+  "description": "Quick notes and reminders between your phone and PCs",
+  "main": "main.js",
+  "author": "Allo",
+  "private": true,
+  "scripts": {
+    "ui": "node copy-ui.js",
+    "start": "node copy-ui.js && electron .",
+    "dist": "node copy-ui.js && electron-builder --win nsis"
+  },
+  "build": {
+    "appId": "app.alloresearch.inbox",
+    "productName": "allo-inbox",
+    "executableName": "allo-inbox",
+    "files": [
+      "main.js",
+      "preload.js",
+      "ui/**",
+      "assets/**"
+    ],
+    "win": {
+      "icon": "assets/icon.ico",
+      "target": "nsis"
+    },
+    "nsis": {
+      "oneClick": true,
+      "perMachine": false,
+      "artifactName": "allo-inbox-setup.${ext}",
+      "shortcutName": "αλλο inbox",
+      "runAfterFinish": true
+    },
+    "directories": {
+      "output": "dist"
+    }
+  },
+  "devDependencies": {
+    "electron": "^45.5.0",
+    "electron-builder": "^26.18.0"
+  }
+}
