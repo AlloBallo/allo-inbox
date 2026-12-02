@@ -114,4 +114,6 @@ Fonts: Archivo, IBM Plex Mono and EB Garamond, all under the SIL Open Font Licen
 
 ## License
 
-MIT, see [LICENSE](LICENSE).
+[PolyForm Noncommercial 1.0.0](LICENSE.md). You're free to download, use, change and share αλλο inbox for **personal and other non-commercial use**. You may **not** sell it, resell it, or use it commercially. For commercial use, ask the author for permission first.
+
+The bundled fonts keep their own license (SIL Open Font License).
